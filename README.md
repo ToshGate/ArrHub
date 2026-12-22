@@ -13,6 +13,35 @@ App Android para gerir, num só sítio, o **Seerr**, o **Radarr**, o **Sonarr**,
 
 > **Desenvolvido com IA.** O código desta app foi escrito com um assistente de IA (Claude, da Anthropic). Usa-a por tua conta e risco.
 
+## Capturas de ecrã
+
+<p align="center">
+  <img src="docs/screenshots/tablet-seerr.png" width="820" alt="Seerr num tablet">
+</p>
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/seerr-descobrir.png" width="200" alt="Seerr: Descobrir"><br><sub>Seerr: Descobrir</sub></td>
+    <td align="center"><img src="docs/screenshots/seerr-generos.png" width="200" alt="Seerr: géneros e estúdios"><br><sub>Seerr: géneros e estúdios</sub></td>
+    <td align="center"><img src="docs/screenshots/seerr-detalhe.png" width="200" alt="Seerr: detalhe de uma série"><br><sub>Seerr: detalhe de uma série</sub></td>
+    <td align="center"><img src="docs/screenshots/seerr-pedidos.png" width="200" alt="Seerr: pedidos"><br><sub>Seerr: pedidos</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/radarr-biblioteca.png" width="200" alt="Radarr: biblioteca"><br><sub>Radarr: biblioteca</sub></td>
+    <td align="center"><img src="docs/screenshots/radarr-filme.png" width="200" alt="Radarr: detalhe de um filme"><br><sub>Radarr: detalhe de um filme</sub></td>
+    <td align="center"><img src="docs/screenshots/radarr-pesquisa-interativa.png" width="200" alt="Radarr: pesquisa interativa"><br><sub>Radarr: pesquisa interativa</sub></td>
+    <td align="center"><img src="docs/screenshots/sonarr-serie.png" width="200" alt="Sonarr: temporadas e episódios"><br><sub>Sonarr: temporadas e episódios</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/qbittorrent.png" width="200" alt="qBittorrent"><br><sub>qBittorrent</sub></td>
+    <td align="center"><img src="docs/screenshots/ficheiros.png" width="200" alt="Ficheiros"><br><sub>Ficheiros</sub></td>
+    <td align="center"><img src="docs/screenshots/menu.png" width="200" alt="Menu lateral"><br><sub>Menu lateral</sub></td>
+    <td align="center"><img src="docs/screenshots/seerr-claro.png" width="200" alt="Tema claro"><br><sub>Tema claro</sub></td>
+  </tr>
+</table>
+
+Os filmes, as séries, as capas e os endereços são inventados.
+
 ## Requisitos
 
 - **Android 8.0 ou superior** (`minSdk 26`, `targetSdk 36`), em telemóveis e tablets.
