@@ -11,7 +11,7 @@
 
 App Android para gerir, num só sítio, o **Seerr**, o **Radarr**, o **Sonarr**, o **qBittorrent** e os ficheiros do servidor através do **File Browser**.
 
-> **Desenvolvido com IA.** O código desta app foi escrito com a ajuda de um assistente de IA (Claude, da Anthropic) e revisto e testado pelo autor. Usa-a por tua conta e risco.
+> **Desenvolvido com IA.** O código desta app foi escrito com um assistente de IA (Claude, da Anthropic). Usa-a por tua conta e risco.
 
 ## Requisitos
 
