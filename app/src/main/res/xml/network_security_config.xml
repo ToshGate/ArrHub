@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  As apps estão expostas em domínio/IP público.
+  - HTTPS é fortemente recomendado (as API keys viajam em cada pedido).
+  - HTTP em claro é permitido para não bloquear quem acede por IP sem TLS.
+    Se só usas HTTPS, muda cleartextTrafficPermitted para "false".
+  - Certificados de CAs instaladas pelo utilizador são aceites (útil para
+    certificados self-signed: instala a CA em Definições > Segurança > Encriptação e credenciais).
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+            <certificates src="user" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>
